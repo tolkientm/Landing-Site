@@ -7,7 +7,7 @@
   /* ---------- CONFIGURAÇÃO ---------- */
   var CONFIG = {
     // Número no formato internacional, só dígitos (55 + DDD + número)
-    whatsappNumero: '5527999983156',
+    whatsappNumero: '5527999519517',
     // Mensagem que já abre pronta no WhatsApp do cliente
     whatsappMensagem: 'Olá, vim pelo site. O plano de saúde negou um tratamento/cirurgia e preciso de orientação jurídica.'
   };
