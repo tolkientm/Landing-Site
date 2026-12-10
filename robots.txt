@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /configuracao/
+
+Sitemap: https://saude.davidpassosadvocacia.com.br/sitemap.xml
